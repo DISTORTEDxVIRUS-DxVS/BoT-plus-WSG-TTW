@@ -1,25 +1,3 @@
-[Installation Guide - TTW WSG Phase 2.html](https://github.com/user-attachments/files/36283711/Installation.Guide.-.TTW.WSG.Phase.2.html)
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TTW WSG Phase 2 — Installation guide</title>
-<style>
-:root{color-scheme:light;--ink:#202b2b;--sub:#526361;--line:#dfe6dc;--code:#eef1ea}
-*{box-sizing:border-box}body{margin:0;background:#f4f5f0;color:var(--ink);font-family:Segoe UI,system-ui,Arial,sans-serif;font-size:16px;line-height:1.6}
-main{max-width:1100px;margin:32px auto;padding:42px 56px;background:#fff;border-radius:14px;box-shadow:0 6px 24px rgba(35,55,42,.07)}
-h1{font-size:42px;margin:0;color:#213e32;line-height:1.14;letter-spacing:-1px}h2{font-size:26px;color:#294b3b;border-bottom:1px solid var(--line);padding-bottom:10px;margin-top:36px}
-h1+h2{font-size:21px;color:var(--sub);font-weight:500;border:none;padding:0;margin:9px 0 20px}h3{font-size:19px;color:#345b47;margin-top:28px}
-p,li{overflow-wrap:anywhere}a{color:#176848;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#0d3e29}
-blockquote{background:#f1f6ef;border-left:4px solid #5e8d62;padding:10px 18px;margin:22px 0;color:#244331}blockquote p{margin:5px 0}
-pre{padding:15px 18px;background:#172b23;color:#e7f5e5;overflow-x:auto;border-radius:8px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere}
-code{font-family:Consolas,monospace;font-size:.9em;background:var(--code);border-radius:4px;padding:2px 5px;overflow-wrap:anywhere}pre code{color:inherit;background:none;padding:0;font-size:.9em}
-table{border-collapse:collapse;width:100%;margin:17px 0;font-size:14px}th{background:#345a45;color:white;text-align:left;font-weight:600}
-td,th{border:1px solid #dce5da;padding:10px;vertical-align:top;overflow-wrap:anywhere}tbody tr:nth-child(even){background:#f8faf6}td code{white-space:normal;overflow-wrap:anywhere}
-hr{border:0;border-top:2px solid var(--line);margin:32px 0}ol,ul{padding-left:26px}li{margin:5px 0}strong{font-weight:650;color:#213e32}th strong{color:white}
-@media(max-width:750px){main{margin:0;padding:22px;border-radius:0}h1{font-size:34px}table{font-size:12px}td,th{padding:6px}}
-@media print{body{background:white}main{margin:0;padding:0;box-shadow:none}pre{background:#eef1ea;color:black}table,tr,pre,blockquote{break-inside:avoid}h2,h3{break-after:avoid}a{color:#254e3a}}
 </style>
 </head><body><main><h1 id="ttw-wsg-phase-2">TTW WSG Phase 2</h1>
 <h2 id="private-wabbajack-installation-guide">Private Wabbajack installation guide</h2>
