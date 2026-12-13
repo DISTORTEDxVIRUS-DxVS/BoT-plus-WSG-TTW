@@ -1,1 +1,41 @@
-"machineURL": "BoTPlusWSGTTW"
+[
+  {
+    "$type": "ModListMetadata, Wabbajack.Lib",
+    "title": "BoT plus WSG TTW",
+    "description": "A Tale of Two Wastelands 3.4 modlist based on The Best of Times and Wasteland Survival Guide, with compatible additions, fixes, generated LOD, Root Builder and ultrawide configuration. Requires Fallout 3 GOTY and Fallout: New Vegas Ultimate. Four documented manual post-install steps are required.",
+    "author": "DISTORTEDxVIRUS",
+    "maintainers": [
+      "github/DISTORTEDxVIRUS-DxVS"
+    ],
+    "game": "falloutnewvegas",
+    "tags": [
+      "SFW",
+      "Steam",
+      "DLC Required",
+      "Survival",
+      "Combat Overhaul"
+    ],
+    "nsfw": false,
+    "image_contains_title": false,
+    "force_down": true,
+    "links": {
+      "$type": "Links, Wabbajack.Lib",
+      "image": "",
+      "readme": "https://github.com/DISTORTEDxVIRUS-DxVS/BoT-plus-WSG-TTW/blob/main/README.md",
+      "download": "https://authored-files.wabbajack.org/BoT%20plus%20WSG%20TTW.wabbajack_98ddbeb2-e47b-44cb-bb60-dac8115dac0a",
+      "machineURL": "BoTPlusWSGTTW",
+      "discordURL": ""
+    },
+    "download_metadata": {
+      "$type": "DownloadMetadata, Wabbajack.Lib",
+      "Hash": "OxKRS+ybDY0=",
+      "Size": 726486697,
+      "NumberOfArchives": 423,
+      "SizeOfArchives": 19746481540,
+      "NumberOfInstalledFiles": 68782,
+      "SizeOfInstalledFiles": 46279149626,
+      "TotalSize": 66025631166
+    },
+    "version": "0.1.1"
+  }
+]
