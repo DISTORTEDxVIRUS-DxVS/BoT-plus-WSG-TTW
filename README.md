@@ -1,4 +1,3 @@
-</style>
 </head><body><main><h1 id="ttw-wsg-phase-2">TTW WSG Phase 2</h1>
 <h2 id="private-wabbajack-installation-guide">Private Wabbajack installation guide</h2>
 <p><strong>Version 0.1.1 | Tested 13 December 2026</strong></p>
