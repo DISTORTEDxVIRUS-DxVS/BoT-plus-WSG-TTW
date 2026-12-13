@@ -20,7 +20,7 @@
     "force_down": true,
     "links": {
       "$type": "Links, Wabbajack.Lib",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DISTORTEDxVIRUS-DxVS/BoT-plus-WSG-TTW/main/cover.jpg",
       "readme": "https://github.com/DISTORTEDxVIRUS-DxVS/BoT-plus-WSG-TTW/blob/main/README.md",
       "download": "https://authored-files.wabbajack.org/BoT%20plus%20WSG%20TTW.wabbajack_98ddbeb2-e47b-44cb-bb60-dac8115dac0a",
       "machineURL": "BoTPlusWSGTTW",
