@@ -1,5 +1,4 @@
 </head><body><main><h1 id="ttw-wsg-phase-2">TTW WSG Phase 2</h1>
-<h2 id="private-wabbajack-installation-guide">Private Wabbajack installation guide</h2>
 <p><strong>Version 0.1.1 | Tested 13 December 2026</strong></p>
 <p>A Tale of Two Wastelands 3.4 modlist based on The Best of Times and Wasteland Survival Guide, including the installed WSG additions, compatibility patches, generated LOD and ultrawide configuration. This is a private local compilation, not an official release of either guide.</p>
 <blockquote>
